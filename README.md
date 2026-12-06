@@ -1,5 +1,3 @@
-# Boost-Converter Based LED Flashlight
-
 ## Feedback-Controlled Boost Converter
 
 A DC-DC boost converter that steps a 9 V battery up to about 30 V, with the output voltage regulated by an ATtiny85. The microcontroller measures the output through a resistor divider and adjusts the PWM duty cycle of the switch. The power stage was first simulated in LTspice, then built on perfboard.
